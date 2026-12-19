@@ -1,7 +1,7 @@
 url: https://new.activitar.com
-status: up
+status: degraded
 code: 200
-responseTime: 763
-lastUpdated: 2026-12-18T23:03:50.305Z
+responseTime: 11690
+lastUpdated: 2026-12-19T10:05:26.685Z
 startTime: 2021-06-08T12:30:19.000Z
 generator: Upptime <https://github.com/upptime/upptime>
