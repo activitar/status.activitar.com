@@ -61,17 +61,17 @@
     "url": "https://activitar.com",
     "icon": "https://icons.duckduckgo.com/ip3/activitar.com.ico",
     "slug": "activitar-portal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.96%",
-    "time": 2477,
-    "timeDay": 1699,
-    "timeWeek": 5229,
-    "timeMonth": 6108,
-    "timeYear": 2636,
+    "time": 2485,
+    "timeDay": 5708,
+    "timeWeek": 5790,
+    "timeMonth": 6224,
+    "timeYear": 2655,
     "dailyMinutesDown": {
       "2026-01-28": 37,
       "2026-02-25": 12,
@@ -86,7 +86,7 @@
       "2026-10-08": 1053,
       "2026-10-16": 24,
       "2026-11-06": 4,
-      "2026-12-20": 0
+      "2026-12-20": 1
     }
   },
   {
